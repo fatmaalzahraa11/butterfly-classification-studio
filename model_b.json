@@ -1,0 +1,17 @@
+{
+  "arch": "mobilenet_v2",
+  "pretrained": true,
+  "dropout": 0.3,
+  "label_smoothing": 0.1,
+  "batch_size": 16,
+  "workers": 0,
+  "seed": 42,
+  "epochs_frozen": 2,
+  "epochs_finetune": 5,
+  "lr_frozen": 0.001,
+  "lr_backbone": 0.0001,
+  "lr_head": 0.0005,
+  "weight_decay": 0.0001,
+  "patience": 4,
+  "min_delta": 0.0001
+}
